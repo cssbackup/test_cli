@@ -11,7 +11,7 @@ export default function Home() {
           <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
             Grev wine Test Edge Scenario Changed 1.
           </h1>
-          <code>Esten brad mode enscomp</code>
+          <code>GITHUB_APP_CLIENT_SECRET=your_generated_secret</code>
         </div>
 
       </main>
