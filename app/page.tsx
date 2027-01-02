@@ -9,7 +9,8 @@ export default function Home() {
 
         <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
           <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            Merging Auth Changed
+            Merging Auth Changed.
+            Merge #2
           </h1>
           <code>GITHUB_APP_CLIENT_SECRET=your_generated_secret</code>
         </div>
